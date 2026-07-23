@@ -49,6 +49,11 @@ UI Pro Forge is an independently maintained, streamlined build focused on **real
 >
 > Your AI agent can build a genuinely **Persian, right-to-left** storefront or dashboard — not a mirrored LTR afterthought.
 
+<p align="center">
+  <img src="docs/persian-rtl-demo.png" alt="Persian RTL storefront built with UI Pro Forge — Turquoise & Terracotta palette, Vazirmatn font, full right-to-left layout" width="820">
+  <br><em>Example storefront generated with the Persian RTL style & Iranian palette — full RTL layout, Persian numerals, Vazirmatn typography.</em>
+</p>
+
 ---
 
 ## ✨ Features
@@ -191,6 +196,11 @@ npx ui-pro-forge-cli init --ai claude
 > - **🏛 پالتِ «Persian Turquoise & Terracotta»** — رنگ‌های الهام‌گرفته از کاشی‌کاری و معماری ایرانی (فیروزه‌ای، آجری، زعفرانی، لاجوردی)، با کنتراستِ تأییدشدهٔ WCAG.
 >
 > یعنی ایجنتِ هوش مصنوعی‌ات می‌تواند یک فروشگاه یا داشبوردِ **کاملاً فارسی و راست‌به‌چپ** را درست بسازد — نه یک قالبِ چپ‌به‌راستِ آینه‌شده.
+
+<p align="center">
+  <img src="docs/persian-rtl-demo.png" alt="فروشگاه فارسیِ راست‌به‌چپ ساخته‌شده با UI Pro Forge" width="820">
+  <br><em>نمونه فروشگاهِ ساخته‌شده با استایلِ RTL فارسی و پالتِ ایرانی — چیدمانِ کاملاً راست‌به‌چپ، اعداد فارسی، تایپوگرافیِ وزیرمتن.</em>
+</p>
 
 - **۸۵ استایل رابط کاربری** — گلس‌مورفیسم، کلی‌مورفیسم، مینیمالیسم، بروتالیسم، نئومورفیسم، بنتو گرید، دارک‌مود، رابط بومیِ هوش مصنوعی، و **⭐ استایل «Persian Modern / RTL-Native» برای طراحی راست‌به‌چپ**.
 - **۱۹۳ پالت رنگی** — پالت‌های متناسب با صنعت، شامل **⭐ مجموعهٔ «Persian Turquoise & Terracotta» با الهام از کاشی‌کاری ایرانی**.
