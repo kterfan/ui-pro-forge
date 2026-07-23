@@ -28,6 +28,29 @@ npx ui-pro-forge-cli init --ai claude
 
 ---
 
+## 🌟 What This Fork Adds
+
+UI Pro Forge is an independently maintained, streamlined build focused on **real-world, multilingual product design**. Value it adds on top of a stock design database:
+
+| Added value | Why it matters |
+|-------------|----------------|
+| 🇮🇷 **First-class RTL support** | A dedicated **Persian Modern / RTL-Native** style + **Persian Turquoise & Terracotta** palette — most design skills only think left-to-right. Build fully Persian/Arabic products, not mirrored LTR templates. |
+| ⚡ **SolidJS stack** | Added stack-specific guidelines for SolidJS (signals, stores, control-flow) — reactive-framework coverage the original didn't have. |
+| 🧹 **Leaner framework set** | Dropped legacy Windows-only stacks (WPF, UWP) so recommendations stay focused on frameworks people actually ship today. |
+| 🔒 **Zero telemetry, fully offline** | Pure-Python BM25 search, no API keys, no network calls — safe to run inside any agent sandbox. |
+| 📦 **One-command install** | Published to npm as `ui-pro-forge-cli`; works with 15+ AI assistants out of the box. |
+
+> ### 🇮🇷 ⭐ Built for Persian / RTL — the standout feature
+>
+> Unlike design skills that only reason left-to-right, UI Pro Forge treats **right-to-left as a first-class citizen**:
+>
+> - **🎨 "Persian Modern / RTL-Native" style** — full RTL layout with CSS logical properties, correct directional-icon flipping, and Persian fonts (Vazirmatn / IRANSans).
+> - **🏛 "Persian Turquoise & Terracotta" palette** — colors drawn from Iranian tilework and architecture (turquoise, terracotta, saffron, indigo), WCAG-verified.
+>
+> Your AI agent can build a genuinely **Persian, right-to-left** storefront or dashboard — not a mirrored LTR afterthought.
+
+---
+
 ## ✨ Features
 
 - **85 UI Styles** — Glassmorphism, Claymorphism, Minimalism, Brutalism, Neumorphism, Bento Grid, Dark Mode, AI-Native UI, **Persian Modern / RTL-Native**, and more.
@@ -145,6 +168,18 @@ Licensed under the [MIT License](LICENSE). UI Pro Forge builds on the open-sourc
 # فقط یک دستور — سازگار با Claude Code، Cursor، Windsurf و بیشتر
 npx ui-pro-forge-cli init --ai claude
 ```
+
+## 🌟 ارزش افزودهٔ این فورک
+
+این نسخه یک بیلدِ مستقل، بهینه‌شده و متمرکز بر **طراحیِ واقعیِ محصولاتِ چندزبانه** است. مزیت‌هایی که نسبت به یک پایگاه‌دانشِ طراحیِ معمولی اضافه می‌کند:
+
+| ارزش افزوده | چرا مهم است |
+|-------------|-------------|
+| 🇮🇷 **پشتیبانی درجه‌یک از راست‌به‌چپ** | یک استایلِ اختصاصیِ **Persian Modern / RTL-Native** به‌همراه پالتِ **Persian Turquoise & Terracotta** — بیشتر اسکیل‌های طراحی فقط چپ‌به‌راست فکر می‌کنند. اینجا محصولِ کاملاً فارسی/عربی می‌سازی، نه قالبِ آینه‌شده. |
+| ⚡ **استکِ SolidJS** | افزودنِ راهنمای اختصاصیِ SolidJS (سیگنال‌ها، استورها، کنترل‌فلو) — پوششی که نسخهٔ اصلی نداشت. |
+| 🧹 **مجموعه‌فریمورکِ سبک‌تر** | حذفِ استک‌های قدیمیِ مخصوصِ ویندوز (WPF و UWP) تا پیشنهادها روی فریمورک‌هایی که امروز واقعاً استفاده می‌شوند متمرکز بماند. |
+| 🔒 **بدون تله‌متری، کاملاً آفلاین** | موتور جست‌وجوی BM25 با پایتونِ خالص، بدون کلید API و بدون درخواست شبکه — امن برای اجرا داخل هر سندباکسِ ایجنت. |
+| 📦 **نصب با یک دستور** | منتشرشده روی npm با نامِ `ui-pro-forge-cli`؛ سازگار با بیش از ۱۵ دستیار هوش مصنوعی. |
 
 ## ✨ امکانات
 
