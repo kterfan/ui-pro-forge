@@ -1,0 +1,65 @@
+{
+  "name": "ui-pro-forge-cli",
+  "version": "2.5.0",
+  "description": "CLI to install UI Pro Forge skill for AI coding assistants",
+  "type": "module",
+  "bin": {
+    "uiforge": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "assets"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "bun run src/index.ts",
+    "sync:assets": "node scripts/sync-assets.mjs",
+    "check:assets": "node scripts/sync-assets.mjs --check",
+    "validate:csv": "cd .. && python3 scripts/validate-csv.py",
+    "smoke:domains": "cd .. && bash scripts/smoke-domains.sh",
+    "smoke:stacks": "cd .. && bash scripts/smoke-stacks.sh",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run sync:assets && npm run validate:csv && npm run smoke:domains && npm run smoke:stacks && npm run typecheck && npm run build"
+  },
+  "keywords": [
+    "claude-code",
+    "claude-skill",
+    "cursor",
+    "cursor-ai",
+    "ai-agent",
+    "ai-coding-assistant",
+    "ui",
+    "ux",
+    "ui-ux",
+    "design",
+    "design-system",
+    "design-intelligence",
+    "color-palette",
+    "typography",
+    "tailwind",
+    "shadcn",
+    "accessibility",
+    "wcag",
+    "windsurf",
+    "copilot",
+    "codex",
+    "ai",
+    "skill",
+    "agent-skill"
+  ],
+  "author": "kterfan",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "ora": "^8.1.1",
+    "prompts": "^2.4.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/bun": "^1.1.14",
+    "@types/node": "^22.10.1",
+    "@types/prompts": "^2.4.9",
+    "typescript": "^5.7.2"
+  }
+}
