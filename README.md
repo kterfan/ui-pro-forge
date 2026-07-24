@@ -83,31 +83,32 @@ UI Pro Forge is an independently maintained, streamlined build focused on **real
 
 ## 🚀 Installation
 
-### Recommended — CLI
+### Recommended — no install needed
+
+Run it straight from npm with `npx` (nothing to install, always the latest version):
 
 ```bash
-# Install globally
-npm install -g ui-pro-forge-cli
-
 # Initialize for your assistant (run inside your project)
-uipro init --ai claude      # Claude Code
-uipro init --ai cursor      # Cursor
-uipro init --ai windsurf    # Windsurf
-uipro init --ai copilot     # GitHub Copilot
-uipro init --ai all         # Every supported assistant
+npx ui-pro-forge-cli init --ai claude      # Claude Code
+npx ui-pro-forge-cli init --ai cursor      # Cursor
+npx ui-pro-forge-cli init --ai windsurf    # Windsurf
+npx ui-pro-forge-cli init --ai copilot     # GitHub Copilot
+npx ui-pro-forge-cli init --ai all         # Every supported assistant
 ```
 
-Install once for **all** projects:
+Install once for **all** projects (writes to your home directory instead of the current project):
 
 ```bash
-uipro init --ai claude --global   # → ~/.claude/skills/
-uipro init --ai cursor --global   # → ~/.cursor/skills/
+npx ui-pro-forge-cli init --ai claude --global   # → ~/.claude/skills/
+npx ui-pro-forge-cli init --ai cursor --global   # → ~/.cursor/skills/
 ```
 
-Or run without installing anything:
+Other commands:
 
 ```bash
-npx ui-pro-forge-cli init --ai claude
+npx ui-pro-forge-cli update              # Refresh skill files
+npx ui-pro-forge-cli uninstall           # Remove the skill
+npx ui-pro-forge-cli uninstall --global  # Remove the global install
 ```
 
 > **Prerequisite:** Python 3.x (standard library only — the scripts install nothing and make no network calls). Install it yourself from [python.org](https://www.python.org/downloads/) if it's missing.
@@ -250,28 +251,31 @@ npx ui-pro-forge-cli init --ai claude
 
 ## 🚀 نصب
 
-### روش پیشنهادی — از طریق CLI
+### روش پیشنهادی — بدون نیاز به نصب
+
+مستقیم از npm با `npx` اجرا کن (چیزی نصب نمی‌شود و همیشه آخرین نسخه است):
 
 ```bash
-# نصب سراسری
-npm install -g ui-pro-forge-cli
-
 # راه‌اندازی برای دستیارِ تو (داخل پوشهٔ پروژه اجرا کن)
-uipro init --ai claude      # کلود کد
-uipro init --ai cursor      # کرسر
-uipro init --ai all         # همهٔ دستیارهای پشتیبانی‌شده
+npx ui-pro-forge-cli init --ai claude      # کلود کد
+npx ui-pro-forge-cli init --ai cursor      # کرسر
+npx ui-pro-forge-cli init --ai windsurf    # ویندسرف
+npx ui-pro-forge-cli init --ai all         # همهٔ دستیارهای پشتیبانی‌شده
 ```
 
-نصب یک‌بار برای **همهٔ** پروژه‌ها:
+نصب یک‌بار برای **همهٔ** پروژه‌ها (به‌جای پوشهٔ پروژه، در پوشهٔ خانگی نصب می‌شود):
 
 ```bash
-uipro init --ai claude --global   # ← ~/.claude/skills/
+npx ui-pro-forge-cli init --ai claude --global   # ← ~/.claude/skills/
+npx ui-pro-forge-cli init --ai cursor --global   # ← ~/.cursor/skills/
 ```
 
-یا بدون نصب چیزی:
+دستورات دیگر:
 
 ```bash
-npx ui-pro-forge-cli init --ai claude
+npx ui-pro-forge-cli update              # به‌روزرسانی فایل‌های اسکیل
+npx ui-pro-forge-cli uninstall           # حذف اسکیل
+npx ui-pro-forge-cli uninstall --global  # حذف نصبِ سراسری
 ```
 
 > **پیش‌نیاز:** پایتون ۳ (فقط کتابخانهٔ استاندارد — اسکریپت‌ها چیزی نصب نمی‌کنند و به شبکه وصل نمی‌شوند). اگر نصب نیست، خودت از [python.org](https://www.python.org/downloads/) نصبش کن.

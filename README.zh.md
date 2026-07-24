@@ -81,31 +81,32 @@ UI Pro Forge 是一个独立维护、精简优化、专注于**真实多语言�
 
 ## 🚀 安装
 
-### 推荐 —— 使用 CLI
+### 推荐 —— 无需安装
+
+直接用 `npx` 从 npm 运行（无需安装，且始终是最新版本）：
 
 ```bash
-# 全局安装
-npm install -g ui-pro-forge-cli
-
 # 为你的助手初始化（在项目目录内运行）
-uipro init --ai claude      # Claude Code
-uipro init --ai cursor      # Cursor
-uipro init --ai windsurf    # Windsurf
-uipro init --ai copilot     # GitHub Copilot
-uipro init --ai all         # 所有受支持的助手
+npx ui-pro-forge-cli init --ai claude      # Claude Code
+npx ui-pro-forge-cli init --ai cursor      # Cursor
+npx ui-pro-forge-cli init --ai windsurf    # Windsurf
+npx ui-pro-forge-cli init --ai copilot     # GitHub Copilot
+npx ui-pro-forge-cli init --ai all         # 所有受支持的助手
 ```
 
-为**所有**项目安装一次：
+为**所有**项目安装一次（写入主目录而非当前项目）：
 
 ```bash
-uipro init --ai claude --global   # → ~/.claude/skills/
-uipro init --ai cursor --global   # → ~/.cursor/skills/
+npx ui-pro-forge-cli init --ai claude --global   # → ~/.claude/skills/
+npx ui-pro-forge-cli init --ai cursor --global   # → ~/.cursor/skills/
 ```
 
-或者不安装直接运行：
+其他命令：
 
 ```bash
-npx ui-pro-forge-cli init --ai claude
+npx ui-pro-forge-cli update              # 刷新技能文件
+npx ui-pro-forge-cli uninstall           # 移除技能
+npx ui-pro-forge-cli uninstall --global  # 移除全局安装
 ```
 
 > **前置要求：** Python 3.x（仅标准库——脚本不安装任何东西，也不发起网络请求）。若缺失，请自行从 [python.org](https://www.python.org/downloads/) 安装。
