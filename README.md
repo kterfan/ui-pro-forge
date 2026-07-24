@@ -26,6 +26,11 @@
 npx ui-pro-forge-cli init --ai claude
 ```
 
+<p align="center">
+  <img src="docs/demo-before-after.png" alt="Before vs after using UI Pro Forge — generic gray AI output vs designed, on-brand UI" width="880">
+  <br><em>Left: a plain AI agent's generic defaults　·　Right: the same page with UI Pro Forge — designed and on-brand.</em>
+</p>
+
 ---
 
 ## 🌟 What This Fork Adds
@@ -65,6 +70,16 @@ UI Pro Forge is an independently maintained, streamlined build focused on **real
 - **25 Chart Types** — Recommendations for dashboards and analytics.
 - **98 UX Guidelines** — Best practices, anti-patterns, and accessibility rules.
 - **Offline BM25 search engine** — Pure Python standard library. No API keys, no network calls, no telemetry.
+
+<p align="center">
+  <img src="docs/demo-style-gallery.png" alt="A sample of the 85 built-in UI styles" width="880">
+  <br><em>A few of the 85 built-in styles — including the Persian RTL style.</em>
+</p>
+
+<p align="center">
+  <img src="docs/demo-palettes.png" alt="Industry-aligned color palettes, all WCAG-checked" width="880">
+  <br><em>Industry-aligned palettes, all WCAG-checked — plus the signature Persian set.</em>
+</p>
 
 ## 🚀 Installation
 
@@ -126,6 +141,11 @@ Make a mobile app UI for e-commerce in Flutter
 | **Mobile** | SwiftUI, Jetpack Compose, React Native, Flutter |
 | **Desktop** | JavaFX, WinUI 3, Avalonia, Uno Platform |
 
+<p align="center">
+  <img src="docs/demo-mobile-rtl.png" alt="Mobile Persian RTL storefront" width="300">
+  <br><em>Responsive down to mobile — RTL layout holds at 375px.</em>
+</p>
+
 ## 🛠 Design System Command (Advanced)
 
 Query the engine directly from the shell:
@@ -139,6 +159,11 @@ python3 .claude/skills/ui-pro-forge/scripts/search.py "rtl persian" --domain sty
 python3 .claude/skills/ui-pro-forge/scripts/search.py "persian turquoise" --domain color
 python3 .claude/skills/ui-pro-forge/scripts/search.py "reactivity signal" --stack solidjs
 ```
+
+<p align="center">
+  <img src="docs/demo-terminal.png" alt="Design system generator terminal output" width="820">
+  <br><em>One command returns a complete, industry-matched design system.</em>
+</p>
 
 ## 🤝 Contributing
 
@@ -207,6 +232,21 @@ npx ui-pro-forge-cli init --ai claude
 - **۷۴ ترکیب فونت** — تایپوگرافیِ منتخب همراه با ایمپورت آمادهٔ Google Fonts.
 - **۲۱ استکِ فنی** — React، Next.js، Vue، Svelte، **SolidJS**، Astro، Nuxt، Angular، Laravel، SwiftUI، React Native، Flutter، HTML+Tailwind، shadcn/ui، Jetpack Compose، Three.js، JavaFX، WinUI 3، Avalonia، Uno Platform.
 - **موتور جست‌وجوی BM25 آفلاین** — کاملاً با کتابخانهٔ استاندارد پایتون. بدون کلید API، بدون درخواست شبکه، بدون تله‌متری.
+
+<p align="center">
+  <img src="docs/demo-style-gallery.png" alt="نمونه‌ای از ۸۵ استایل داخلی" width="880">
+  <br><em>نمونه‌ای از ۸۵ استایلِ داخلی — شاملِ استایلِ فارسیِ راست‌به‌چپ.</em>
+</p>
+
+<p align="center">
+  <img src="docs/demo-palettes.png" alt="پالت‌های رنگیِ متناسب با صنعت" width="880">
+  <br><em>پالت‌های متناسب با صنعت، همه با کنتراستِ تأییدشدهٔ WCAG — به‌همراه مجموعهٔ ویژهٔ ایرانی.</em>
+</p>
+
+<p align="center">
+  <img src="docs/demo-mobile-rtl.png" alt="نسخهٔ موبایلِ فروشگاه فارسی" width="300">
+  <br><em>ریسپانسیو تا موبایل — چیدمانِ راست‌به‌چپ در ۳۷۵ پیکسل هم درست می‌ماند.</em>
+</p>
 
 ## 🚀 نصب
 
