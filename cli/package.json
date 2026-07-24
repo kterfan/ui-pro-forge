@@ -1,10 +1,10 @@
 {
   "name": "ui-pro-forge-cli",
-  "version": "2.5.0",
+  "version": "2.5.1",
   "description": "CLI to install UI Pro Forge skill for AI coding assistants",
   "type": "module",
   "bin": {
-    "uiforge": "dist/index.js"
+    "uipro": "dist/index.js"
   },
   "files": [
     "dist",
